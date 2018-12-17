@@ -24,7 +24,6 @@ You can help contributing to this wiki by contacting me at basebandresearch [at]
 - p0sixninja (Joshua Hill)
 - Osmocom
 - Qualcomm
-- Musclenerd
 
 ## With love for and code from
 - Libqti
