@@ -31,7 +31,7 @@ As you can see the model of the NAND explains the pagesize and the storage size.
 The identifier 4G means that the flash storage is 4Gbit in size, 2G means 2Gbit flash storage.  
 The identifier 08 means x8 pagesize, thus 2112 bytes (2048 + 64 bytes).  
 The identifier 16 means x16 pagesize, thus 1056 words (1024 + 32 words).  
-Format example: 
+Format example:  
 `MT - 29F - 4G - 16 - A - B - C`  
 `(MICROTEC) - (FAMILY) - (NAND DENSITY) - (DEVICE WIDTH IN BITS) - LEVEL (A = SLC) - OPERATING VOLTAGE RANGE (A = 3.3V, B = 1.8V) - FEATURE SET`
 
