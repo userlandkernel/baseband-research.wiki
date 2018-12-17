@@ -15,7 +15,7 @@ The hardware used differs per device and baseband chip and vendor of the chip, b
 [maybe later, or add em]
 
 ## iPhone 4S Qualcomm Baseband
-**Baseband name:** Qualcomm 
+**Baseband name:** Qualcomm  
 **Baseband internal chip name:** Q6695 SSMFTSZ 4307  
 **Processor name:** Hexagon DSP  
 **Radio Transceiver name:** Qualcomm  
